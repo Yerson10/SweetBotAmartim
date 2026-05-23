@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Torta de Chocolate",
+      "category": "cumpleaños",
+      "price": 80000,
+      "size": "20 personas",
+      "description": "Torta de chocolate con decoración personalizada"
+    },
+    {
+      "id": 2,
+      "name": "Cupcakes Personalizados",
+      "category": "cumpleaños",
+      "price": 35000,
+      "size": "12 unidades",
+      "description": "Cupcakes decorados para eventos"
+    },
+    {
+      "id": 3,
+      "name": "Cheesecake de Fresa",
+      "category": "postres",
+      "price": 50000,
+      "size": "10 personas",
+      "description": "Cheesecake artesanal con fresa"
+    }
+  ]
+}

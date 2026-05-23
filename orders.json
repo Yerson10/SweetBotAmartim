@@ -1,0 +1,28 @@
+{
+    "orders": [
+        {
+            "id": 1,
+            "customer": "usuario",
+            "product": "torta de chocolate",
+            "quantity": 1,
+            "status": "pendiente",
+            "created": "2026-05-23 12:52:31"
+        },
+        {
+            "id": 2,
+            "customer": "Yerson",
+            "product": "reposteria",
+            "quantity": 1,
+            "status": "pendiente",
+            "created": "2026-05-23 12:56:49"
+        },
+        {
+            "id": 3,
+            "customer": "anonimo",
+            "product": "torta mediana",
+            "quantity": 1,
+            "status": "pendiente",
+            "created": "2026-05-23 12:58:18"
+        }
+    ]
+}

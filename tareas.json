@@ -1,0 +1,14 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Preparar clase de matemáticas",
+            "description": "Preparar la clase de matemáticas para el lunes",
+            "priority": "alta",
+            "completed": true,
+            "created": "2026-05-23 11:17:15"
+        }
+    ],
+    "next_id": 2,
+    "last_save": "2026-05-23 11:17:23"
+}

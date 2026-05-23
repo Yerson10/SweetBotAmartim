@@ -1,0 +1,5 @@
+groq>=0.4.1
+python.dotenv==1.0.0
+flask==3.0.0
+matplotlib==3.8.0
+streamlit
